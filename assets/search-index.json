@@ -219,11 +219,18 @@
   "description": "A recording studio service covers tracking, mixing, mastering, rehearsal, and voiceover — here is what each one means, what to ask before you book, and what it costs at Mohikontok Sound Lab in the Bronx.",
   "keywords": "recording studio service tracking mixing mastering rehearsal voiceover podcast Room A Room B rates booking",
   "title": "What Is a Recording Studio Service? What You Get When You Book | Mohikontok Sound Lab Blog",
-  "url": "posts/recording-studio-service.html" },
+  "url": "posts/recording-studio-service.html"
+ },
  {
   "description": "What an audio design service actually does — sound effects, ambience, dialogue cleanup and mixing for video, podcasts and ads — how it differs from mixing and mastering, and what to ask before you hire one.",
   "keywords": "audio design service sound design effects ambience dialogue cleanup mixing video podcast ads Room A Room B rates booking",
   "title": "What Is an Audio Design Service? | Mohikontok Sound Lab Blog",
   "url": "posts/what-is-an-audio-design-service.html"
+ },
+ {
+  "description": "What a sound effects design service does — Foley, spot effects, ambience and designed sounds for film, video, podcasts and ads — how effects are made, what to bring to a session, and what it costs at a Bronx studio.",
+  "keywords": "sound effects design service foley spot effects ambience designed sounds film video podcast ads Room A Room B rates booking",
+  "title": "What Is a Sound Effects Design Service? | Mohikontok Sound Lab Blog",
+  "url": "posts/sound-effects-design-service.html"
  }
 ]
