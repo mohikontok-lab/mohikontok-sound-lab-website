@@ -49,8 +49,8 @@
     {
       id: "hours",
       keys: ["hour", "hours", "open", "opening", "close", "closing", "when", "time", "timing", "সময়", "খোলা", "কখন"],
-      en: "We\u2019re open 24/7. Bookable sessions run 10 AM to 10 PM, seven days a week.",
-      bn: "আমরা ২৪/৭ খোলা। বুকিং করা যায় সকাল ১০টা থেকে রাত ১০টা, সপ্তাহে সাত দিন।"
+      en: "We\u2019re open daily 10 AM to 10 PM, seven days a week. Book a two-hour session online.",
+      bn: "আমরা প্রতিদিন সকাল ১০টা থেকে রাত ১০টা পর্যন্ত খোলা, সপ্তাহে সাত দিন। অনলাইনে দুই ঘণ্টার সেশন বুক করুন।"
     },
     {
       id: "location",
