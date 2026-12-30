@@ -45,22 +45,21 @@
 
   <section aria-label="Mohikontok Playlist">
     <h2>Mohikontok Playlist</h2>
-    <p>29 songs from Suno, @mohikontok, starting with শুধু বলার জন্য. Total playing time: 1:11:18. Press Play inside the Suno player to start a track.</p>
+    <p>18 songs from Suno, @mohikontok, starting with Piano Under the Tree. Total playing time: 39:58. Press Play inside the Suno player to start a track.</p>
     <div class="card">
-      <h3 id="radioNowPlaying">Now playing: 1. শুধু বলার জন্য (2:00)</h3>
-      <iframe id="radioPlayer" src="https://suno.com/embed/e776be3f-9745-46c7-9d07-86017b5c2b38" height="200" style="width:100%;border:0;background:#000" title="Mohikontok Playlist player" allow="autoplay; encrypted-media"></iframe>
+      <h3 id="radioNowPlaying">Now playing: 1. Piano Under the Tree (1:17)</h3>
+      <iframe id="radioPlayer" src="https://suno.com/embed/c82e6c83-b3dd-4fa2-9e20-d507f38dc0e5" height="200" style="width:100%;border:0;background:#000" title="Mohikontok Playlist player" allow="autoplay; encrypted-media"></iframe>
       <p>
         <button type="button" class="button" id="radioPrev">⏮ Previous</button>
         <button type="button" class="button" id="radioNext">Next ⏭</button>
         <button type="button" class="button outline" id="radioShuffle">Shuffle</button>
       </p>
-      <p class="note">Suno's embed does not tell this page when a track ends, so Next / Previous are manual — it does not auto-advance on its own. <a id="radioOpenOnSuno" href="https://suno.com/song/e776be3f-9745-46c7-9d07-86017b5c2b38">Open this song on Suno</a></p>
+      <p class="note">Suno's embed does not tell this page when a track ends, so Next / Previous are manual — it does not auto-advance on its own. <a id="radioOpenOnSuno" href="https://suno.com/song/c82e6c83-b3dd-4fa2-9e20-d507f38dc0e5">Open this song on Suno</a></p>
     </div>
     <ol id="radioTrackList"></ol>
-    <p class="note">Note: the two “Fingerpicked Pulse” entries are two different songs (2:33 and 2:04). <a href="https://suno.com/@mohikontok">See all 188 songs on Suno</a></p>
+    <p class="note"><a href="https://suno.com/@mohikontok">See all 188 songs on Suno</a></p>
     <script>
     const radioTracks = [
-    ["শুধু বলার জন্য","2:00","https://suno.com/embed/e776be3f-9745-46c7-9d07-86017b5c2b38","https://suno.com/song/e776be3f-9745-46c7-9d07-86017b5c2b38"],
     ["Piano Under the Tree","1:17","https://suno.com/embed/c82e6c83-b3dd-4fa2-9e20-d507f38dc0e5","https://suno.com/song/c82e6c83-b3dd-4fa2-9e20-d507f38dc0e5"],
     ["Poetry reading and recording workshop","3:54","https://suno.com/embed/7e68ea68-286f-493a-9b82-1b7fcfd6d6f4","https://suno.com/song/7e68ea68-286f-493a-9b82-1b7fcfd6d6f4"],
     ["Spotlight on Excellence","1:20","https://suno.com/embed/26adea44-8658-4570-b7b8-669611c7c715","https://suno.com/song/26adea44-8658-4570-b7b8-669611c7c715"],
@@ -78,17 +77,7 @@
     ["Sound Tide","3:09","https://suno.com/embed/e21b62c6-1efc-49ff-a4e2-b61946e5336a","https://suno.com/song/e21b62c6-1efc-49ff-a4e2-b61946e5336a"],
     ["শত্রুতা করবার সময়","0:45","https://suno.com/embed/e02487b9-c4f4-402f-981c-eb43b1176ba9","https://suno.com/song/e02487b9-c4f4-402f-981c-eb43b1176ba9"],
     ["Neon Horizon","1:51","https://suno.com/embed/d190df67-9dbd-4b6d-964a-62a3d5b3bd1d","https://suno.com/song/d190df67-9dbd-4b6d-964a-62a3d5b3bd1d"],
-    ["অমরত্ব কাউকেই আমি দেইনি","1:48","https://suno.com/embed/68aad6c5-31e1-46a3-a392-5b419ba9b048","https://suno.com/song/68aad6c5-31e1-46a3-a392-5b419ba9b048"],
-    ["Slowe Fingerstyle","2:13","https://suno.com/embed/a1b952c0-b882-4657-ad25-799fe98a30fb","https://suno.com/song/a1b952c0-b882-4657-ad25-799fe98a30fb"],
-    ["Slow Fingerstyle","2:18","https://suno.com/embed/fbe93402-eb52-4f5a-9360-aefe4f1527c6","https://suno.com/song/fbe93402-eb52-4f5a-9360-aefe4f1527c6"],
-    ["Melodic Riff","2:18","https://suno.com/embed/03312a84-bf81-403b-b2b8-16ed9af0d446","https://suno.com/song/03312a84-bf81-403b-b2b8-16ed9af0d446"],
-    ["Fingerpicked Pulse","2:33","https://suno.com/embed/b16e07af-9c38-4fa2-8d19-3e6161d2213f","https://suno.com/song/b16e07af-9c38-4fa2-8d19-3e6161d2213f"],
-    ["Fingerpicked Pulse","2:04","https://suno.com/embed/c3172081-c76b-481b-8dd2-a09ccabb2c2d","https://suno.com/song/c3172081-c76b-481b-8dd2-a09ccabb2c2d"],
-    ["Fingerstyle Lullaby 2","7:59","https://suno.com/embed/12df90ac-95ba-4dd5-8d66-783c9b5223d6","https://suno.com/song/12df90ac-95ba-4dd5-8d66-783c9b5223d6"],
-    ["Fingerstyle Lullaby 1","2:27","https://suno.com/embed/9f2bd5b8-b1a0-44c4-80a5-fbe9cc9a10d3","https://suno.com/song/9f2bd5b8-b1a0-44c4-80a5-fbe9cc9a10d3"],
-    ["Raga yaman 2","2:04","https://suno.com/embed/8ef8875d-173c-49dc-b881-d13299dbf767","https://suno.com/song/8ef8875d-173c-49dc-b881-d13299dbf767"],
-    ["Raga yaman 1","2:39","https://suno.com/embed/f8dcb975-cfac-44ee-8bc2-0490c60cdf43","https://suno.com/song/f8dcb975-cfac-44ee-8bc2-0490c60cdf43"],
-    ["Dama dama mast qalandar story","2:45","https://suno.com/embed/de9b4419-e029-4bbb-b189-cffcf8478889","https://suno.com/song/de9b4419-e029-4bbb-b189-cffcf8478889"]
+    ["অমরত্ব কাউকেই আমি দেইনি","1:48","https://suno.com/embed/68aad6c5-31e1-46a3-a392-5b419ba9b048","https://suno.com/song/68aad6c5-31e1-46a3-a392-5b419ba9b048"]
     ];
     let radioOrder = radioTracks.map((_, i) => i);
     let radioPos = 0;
